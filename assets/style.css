@@ -1,0 +1,87 @@
+
+/* Main application */
+.stApp {
+    background-color: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1400px;
+}
+
+/* Main headings */
+h1 {
+    color: #172554 !important;
+    font-weight: 800 !important;
+}
+
+h2, h3 {
+    color: #1e3a8a !important;
+    font-weight: 700 !important;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #172554;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span {
+    color: white !important;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* Dataframes */
+div[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* File uploader */
+div[data-testid="stFileUploader"] {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px dashed #2563eb;
+}
+
+/* Download button */
+.stDownloadButton > button {
+    background-color: #059669;
+    color: white;
+    border-radius: 8px;
+}
+
+/* Dividers */
+hr {
+    border-color: #dbeafe;
+}
